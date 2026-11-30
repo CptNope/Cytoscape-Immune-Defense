@@ -11,6 +11,7 @@ An Asteroids-style arcade shooter set in the bloodstream, with nine bosses based
 [![Play on itch.io](https://img.shields.io/badge/play-itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://cptnope.itch.io/cytoscape-immune-defense)
 [![Play on the web](https://img.shields.io/badge/play-web%20app-10b981?logo=googlechrome&logoColor=white)](https://cptnope.github.io/Cytoscape-Immune-Defense/)
 [![Support the game](https://img.shields.io/badge/support-donate%20on%20itch-ff69b4?logo=githubsponsors&logoColor=white)](https://cptnope.itch.io/cytoscape-immune-defense/donate)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/eXWcYpUf4T)
 <br />
 [![Deploy to GitHub Pages](https://github.com/CptNope/Cytoscape-Immune-Defense/actions/workflows/deploy.yml/badge.svg)](https://github.com/CptNope/Cytoscape-Immune-Defense/actions/workflows/deploy.yml)
 [![CI](https://github.com/CptNope/Cytoscape-Immune-Defense/actions/workflows/ci.yml/badge.svg)](https://github.com/CptNope/Cytoscape-Immune-Defense/actions/workflows/ci.yml)
